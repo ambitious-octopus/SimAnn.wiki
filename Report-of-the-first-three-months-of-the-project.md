@@ -92,7 +92,24 @@ Since the bug problem generated errors in the clustering, all bugs were eliminat
 
 <a href="https://ibb.co/D1XnY8z"><img src="https://i.ibb.co/8m3VbdN/Annotazione-2020-05-06-114435.png" alt="Annotazione-2020-05-06-114435" border="0"></a>
 
-## Step #7 Classification and no-bugs clustering
+## Step #7 No-bugs clustering, Classification and Regression
+
+### Clustering
+
+The dfd subset has been bug cleaned and a clustering has been done. 4 clusters have been identified.
+
+<a href="https://ibb.co/6bxN3Bn"><img src="https://i.ibb.co/VDZ37mj/Annotazione-2020-05-06-114435.png" alt="Annotazione-2020-05-06-114435" border="0"></a>
+
+<a href="https://ibb.co/yPdMyqL"><img src="https://i.ibb.co/kB5r8XY/Annotazione-2020-05-06-132142.png" alt="Annotazione-2020-05-06-132142" border="0"></a>
+
+A regression through a RandomForestRegressor was applied on each cluster. The regression parameters are the input variables and the predicted values are the frechet distances. Below are described the values of the root mean square error and the index of importance of the features in order to calculate the value of the distance of freshness for each cluster.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Q6njYVf/Annotazione-2020-05-06-132904.png" alt="Annotazione-2020-05-06-132904" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/r0v4dqw/Annotazione-2020-05-06-132917.png" alt="Annotazione-2020-05-06-132917" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Dpgrr5J/Annotazione-2020-05-06-132930.png" alt="Annotazione-2020-05-06-132930" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/G9w5s7c/Annotazione-2020-05-06-132944.png" alt="Annotazione-2020-05-06-132944" border="0"></a>
+
+
 
 
 
