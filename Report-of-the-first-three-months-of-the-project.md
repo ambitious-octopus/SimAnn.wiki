@@ -1,6 +1,5 @@
 # Report of the first three months of the project
 
-Author: Francesco Mattioli
 
 **BAM Model Theory:**
 > **[1]** Gatti, D. D., Desiderio, S., Gaffeo, E., Cirillo, P., & Gallegati, M. (2011). Macroeconomics from the Bottom-up (Vol. 1). Springer Science & Business Media.
@@ -122,5 +121,5 @@ A regression through a RandomForestRegressor was applied on each cluster. The re
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/56QZg82/Annotazione-2020-05-06-154042.png" alt="Annotazione-2020-05-06-154042" border="0"></a>
 
 
-
+Author: Francesco Mattioli
 ***
